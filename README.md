@@ -87,9 +87,4 @@ Além dos estudos, compartilho alguns dos meus projetos e experiências através
 <br/>
 <br/>
 
-## 📊 Estatísticas
 
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap;">
-  <img height="125" src="https://github-readme-stats-sigma-five.vercel.app/api?username=JoaoGomes31&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="GitHub Stats" />
-  <img height="215" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=JoaoGomes31&theme=tokyonight&langs_count=9" alt="Top Languages" />
-</div>
